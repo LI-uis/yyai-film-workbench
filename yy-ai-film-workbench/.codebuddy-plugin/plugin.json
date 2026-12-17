@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yy-ai-film-workbench",
+  "version": "1.0.0",
+  "description": "YYai影视工作台：把剧本拆成分镜表，并为每个镜头生成中文关键帧/视频提示词与 MiniMax H3 结构化提示词。",
+  "author": {
+    "name": "YYai"
+  },
+  "keywords": [
+    "影视",
+    "剧本",
+    "分镜",
+    "提示词",
+    "MiniMax H3",
+    "storyboard",
+    "screenplay"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "YYai影视工作台",
+          "en": "YYai Film & TV Workbench"
+        },
+        "description": {
+          "zh": "把剧本变成分镜表和可用的 AI 提示词：逐镜输出中文关键帧提示词、中文视频提示词与 MiniMax H3 结构化提示词。",
+          "en": "Turn a screenplay into a shot list and ready-to-use AI prompts: keyframe and video prompts in Chinese plus structured MiniMax H3 prompts for every shot."
+        }
+      }
+    }
+  }
+}

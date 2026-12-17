@@ -1,0 +1,17 @@
+# macOS / Windows system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Git
+.git/

@@ -1,0 +1,12 @@
+{
+  "name": "yyai-film-workbench-marketplace",
+  "description": "YYai影视工作台的 WorkBuddy 插件市场清单",
+  "plugins": [
+    {
+      "name": "yy-ai-film-workbench",
+      "source": "./yy-ai-film-workbench",
+      "description": "YYai影视工作台：把剧本拆成分镜表，并为每个镜头生成中文关键帧/视频提示词与 MiniMax H3 结构化提示词。",
+      "version": "1.0.0"
+    }
+  ]
+}
