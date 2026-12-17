@@ -21,7 +21,7 @@
 
 ## 方式二：命令行上传（需要 git）
 
-当前 Mac 的 git 因缺少 Xcode 命令行工具不可用。若已装好，可执行：
+确保本机已安装 git（Windows 可安装 Git for Windows，macOS 可执行 `xcode-select --install`），然后执行：
 
 ```bash
 cd yyai-film-workbench-github
@@ -33,7 +33,6 @@ git remote add origin https://github.com/<你的用户名>/yyai-film-workbench.g
 git push -u origin main
 ```
 
-安装 git：执行 `xcode-select --install`，或用 Homebrew `brew install git`。
 
 ## 上传前已做的整理
 
